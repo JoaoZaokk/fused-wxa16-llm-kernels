@@ -8,7 +8,7 @@ import importlib.util
 import sys
 from pathlib import Path
 
-_PKG_DIR = Path(__file__).resolve().parent / "fused_wxa16_llm"
+_PKG_DIR = Path(__file__).parent / "fused_wxa16_llm"
 _PKG_NAME = "_kernel_fused_wxa16_llm"
 
 if _PKG_NAME in sys.modules:

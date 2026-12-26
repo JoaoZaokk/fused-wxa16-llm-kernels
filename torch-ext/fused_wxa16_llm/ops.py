@@ -31,7 +31,7 @@ def _load_library() -> ctypes.CDLL:
         return _LIB
 
     candidates = [
-        Path(__file__).resolve().parent / "libfused_wxa16_llm.so",
+        Path(__file__).parent / "libfused_wxa16_llm.so",
     ]
     last_err: Optional[Exception] = None
     for path in candidates:
