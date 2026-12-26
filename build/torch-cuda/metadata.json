@@ -1,0 +1,17 @@
+{
+  "id": "fused-wxa16-llm-v1-torch-cuda",
+  "name": "fused-wxa16-llm",
+  "version": 1,
+  "license": "Apache-2.0",
+  "backend": {
+    "type": "cuda",
+    "archs": [
+      "sm_80",
+      "sm_86",
+      "sm_89",
+      "sm_90",
+      "sm_120"
+    ]
+  },
+  "python-depends": []
+}

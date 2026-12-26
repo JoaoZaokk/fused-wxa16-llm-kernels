@@ -1,0 +1,13 @@
+[general]
+name = "fused-wxa16-llm"
+license = "Apache-2.0"
+backends = ["cuda"]
+
+[torch]
+src = ["torch-ext/fused_wxa16_llm"]
+
+[kernel.fused_wxa16_llm]
+backend = "cuda"
+src = ["csrc/fused_wxa16.cu"]
+depends = ["torch"]
+capabilities = ["8.0", "8.6", "8.9", "9.0", "12.0"]
